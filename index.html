@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desi Pulse — Your daily dose of India's pop culture & trends</title>
+  <meta name="description" content="The daily buzz from India — Bollywood, OTT, viral moments, memes, music and what's trending across social media. Fresh every day." />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Desi Pulse home">
+        <span class="brand-mark">🔥</span>
+        <span class="brand-text">Desi<span class="brand-accent">Pulse</span></span>
+      </a>
+      <div class="header-meta">
+        <span class="today-pill" id="todayPill">—</span>
+        <button class="refresh-btn" id="refreshBtn" title="Refresh feed">
+          <span class="refresh-icon">⟳</span><span class="refresh-label">Refresh</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="hero-kicker">Your daily dose of India</p>
+      <h1 class="hero-title">What's <span class="grad">buzzing</span> across India right now</h1>
+      <p class="hero-sub">Pop culture, OTT, Bollywood, memes, music and everything going viral on the timeline — refreshed live, every single day.</p>
+      <div class="searchbar">
+        <span class="search-ic">🔎</span>
+        <input id="searchInput" type="search" placeholder="Search the buzz… (e.g. SRK, IPL, web series)" autocomplete="off" />
+      </div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Categories"></nav>
+
+    <section class="status" id="status" hidden></section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+
+    <div class="load-more-wrap">
+      <button class="load-more" id="loadMore" hidden>Show more buzz</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>🔥 <strong>DesiPulse</strong> — built for the culture. Headlines aggregated live from public news feeds.</p>
+      <p class="muted">Updated <span id="updatedAt">just now</span> · Made in India 🇮🇳</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
